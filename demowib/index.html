@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn English with short stories, grammar lessons, vocabulary building exercises, and comprehensive study materials. Perfect for all levels!">
+    <meta name="keywords" content="English learning, grammar lessons, short stories, vocabulary, study materials, English education">
+    <title>English Learning Hub - Stories, Grammar & Study Materials</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">📚 English Hub</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#stories">Stories</a></li>
+                <li><a href="#grammar">Grammar</a></li>
+                <li><a href="#materials">Study Materials</a></li>
+                <li><a href="#vocabulary">Vocabulary</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="game.html" class="btn">Play Neo Crossword </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Learn English with Confidence</h1>
+            <p>Master English through Short Stories, Grammar Lessons, and Interactive Study Materials</p>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="🔍 Search stories, grammar topics, or vocabulary..." class="search-box">
+            </div>
+            <button class="cta-button">Start Learning</button>
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- Stories Section -->
+        <section id="stories" class="section">
+            <h2>📖 English Short Stories</h2>
+            <div class="stories-grid">
+                <div class="card">
+                    <h3>The Lost Key</h3>
+                    <p class="level">Level: Beginner</p>
+                    <p class="story-preview">Once upon a time, a young girl named Emma found a mysterious old key in her grandmother's attic...</p>
+                    <button class="read-btn" onclick="readStory('the-lost-key')">Read Full Story</button>
+                </div>
+                <div class="card">
+                    <h3>Coffee and Dreams</h3>
+                    <p class="level">Level: Intermediate</p>
+                    <p class="story-preview">Sarah sat at her favorite coffee shop every morning, watching people pass by and creating stories in her mind...</p>
+                    <button class="read-btn" onclick="readStory('coffee-dreams')">Read Full Story</button>
+                </div>
+                <div class="card">
+                    <h3>The Bridge Over Tomorrow</h3>
+                    <p class="level">Level: Intermediate</p>
+                    <p class="story-preview">In a small village, there stood an ancient bridge that connected the past with the future...</p>
+                    <button class="read-btn" onclick="readStory('bridge-tomorrow')">Read Full Story</button>
+                </div>
+                <div class="card">
+                    <h3>Whispers in the Wind</h3>
+                    <p class="level">Level: Advanced</p>
+                    <p class="story-preview">The old lighthouse keeper heard voices in the wind, stories of sailors and their forgotten dreams...</p>
+                    <button class="read-btn" onclick="readStory('whispers-wind')">Read Full Story</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grammar Section -->
+        <section id="grammar" class="section">
+            <h2>✏️ Grammar Lessons</h2>
+            <div class="grammar-grid">
+                <div class="card">
+                    <h3>Parts of Speech</h3>
+                    <ul>
+                        <li><strong>Nouns:</strong> Person, place, thing, idea</li>
+                        <li><strong>Verbs:</strong> Action or state of being</li>
+                        <li><strong>Adjectives:</strong> Describe nouns</li>
+                        <li><strong>Adverbs:</strong> Modify verbs, adjectives</li>
+                    </ul>
+                    <button class="learn-btn">Learn More</button>
+                </div>
+                <div class="card">
+                    <h3>Tenses</h3>
+                    <ul>
+                        <li><strong>Present:</strong> He plays football</li>
+                        <li><strong>Past:</strong> He played football</li>
+                        <li><strong>Future:</strong> He will play football</li>
+                        <li><strong>Perfect:</strong> He has played football</li>
+                    </ul>
+                    <button class="learn-btn">Learn More</button>
+                </div>
+                <div class="card">
+                    <h3>Sentence Structure</h3>
+                    <ul>
+                        <li><strong>Simple:</strong> One independent clause</li>
+                        <li><strong>Compound:</strong> Two independent clauses</li>
+                        <li><strong>Complex:</strong> One main + dependent clause</li>
+                        <li><strong>Subject-Verb Agreement</strong></li>
+                    </ul>
+                    <button class="learn-btn">Learn More</button>
+                </div>
+                <div class="card">
+                    <h3>Articles & Prepositions</h3>
+                    <ul>
+                        <li><strong>Articles:</strong> A, An, The</li>
+                        <li><strong>Common Prepositions:</strong> In, On, At, By, To, From</li>
+                        <li><strong>Usage Rules:</strong> When to use each</li>
+                        <li><strong>Practice Examples</strong></li>
+                    </ul>
+                    <button class="learn-btn">Learn More</button>
+                </div>
+                <div class="card">
+                    <h3>Punctuation</h3>
+                    <ul>
+                        <li><strong>Period:</strong> End of sentence</li>
+                        <li><strong>Comma:</strong> Pause and separation</li>
+                        <li><strong>Apostrophe:</strong> Possession and contractions</li>
+                        <li><strong>Semicolon:</strong> Join related clauses</li>
+                    </ul>
+                    <button class="learn-btn">Learn More</button>
+                </div>
+                <div class="card">
+                    <h3>Common Mistakes</h3>
+                    <ul>
+                        <li><strong>Their vs. There:</strong> Common confusion</li>
+                        <li><strong>Its vs. It's:</strong> Possessive vs. contraction</li>
+                        <li><strong>Your vs. You're:</strong> Similar confusion</li>
+                        <li><strong>Common Grammar Errors</strong></li>
+                    </ul>
+                    <button class="learn-btn">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Study Materials Section -->
+        <section id="materials" class="section">
+            <h2>📚 Study Materials</h2>
+            <div class="materials-content">
+                <div class="material-item">
+                    <h3>📝 Vocabulary Lists</h3>
+                    <p>Comprehensive word lists organized by topic and difficulty level. Includes definitions, pronunciations, and example sentences.</p>
+                    <ul>
+                        <li>Business English - Essential 100 words</li>
+                        <li>Daily Conversation - Practical phrases</li>
+                        <li>Academic English - Advanced vocabulary</li>
+                        <li>IELTS/TOEFL preparation words</li>
+                    </ul>
+                </div>
+                <div class="material-item">
+                    <h3>🎯 Practice Exercises</h3>
+                    <p>Interactive exercises to test your understanding and improve your skills.</p>
+                    <ul>
+                        <li>Fill-in-the-blank exercises</li>
+                        <li>Multiple choice questions</li>
+                        <li>Error identification</li>
+                        <li>Translation exercises</li>
+                    </ul>
+                </div>
+                <div class="material-item">
+                    <h3>📖 Reading Comprehension</h3>
+                    <p>Passages with comprehension questions to improve reading and understanding skills.</p>
+                    <ul>
+                        <li>Beginner level passages</li>
+                        <li>Intermediate stories</li>
+                        <li>Advanced articles</li>
+                        <li>News-based readings</li>
+                    </ul>
+                </div>
+                <div class="material-item">
+                    <h3>🗣️ Speaking & Pronunciation</h3>
+                    <p>Tips and guides for improving pronunciation and speaking skills.</p>
+                    <ul>
+                        <li>Phonetic guides</li>
+                        <li>Common pronunciation mistakes</li>
+                        <li>Conversation starters</li>
+                        <li>Dialogue examples</li>
+                    </ul>
+                </div>
+                <div class="material-item">
+                    <h3>✍️ Writing Guide</h3>
+                    <p>Complete guide to improve your writing skills in English.</p>
+                    <ul>
+                        <li>Essay writing tips</li>
+                        <li>Email writing guidelines</li>
+                        <li>Paragraph structure</li>
+                        <li>Common writing mistakes</li>
+                    </ul>
+                </div>
+                <div class="material-item">
+                    <h3>🧪 Test Your Skills</h3>
+                    <p>Full-length mock tests and quizzes to assess your progress.</p>
+                    <ul>
+                        <li>Grammar quizzes</li>
+                        <li>Vocabulary tests</li>
+                        <li>Practice exams</li>
+                        <li>Certificate programs</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vocabulary Section -->
+        <section id="vocabulary" class="section">
+            <h2>🔤 Vocabulary Builder</h2>
+            <div class="vocab-grid">
+                <div class="vocab-card">
+                    <h3>Common Phrases</h3>
+                    <div class="vocab-item">
+                        <strong>"Break a leg"</strong> - Good luck!
+                    </div>
+                    <div class="vocab-item">
+                        <strong>"Piece of cake"</strong> - Something very easy
+                    </div>
+                    <div class="vocab-item">
+                        <strong>"Hit the books"</strong> - Study hard
+                    </div>
+                    <div class="vocab-item">
+                        <strong>"Burn the midnight oil"</strong> - Work very late
+                    </div>
+                </div>
+                <div class="vocab-card">
+                    <h3>Synonym Practice</h3>
+                    <div class="vocab-item">
+                        <strong>Happy:</strong> Joyful, Cheerful, Delighted
+                    </div>
+                    <div class="vocab-item">
+                        <strong>Big:</strong> Large, Enormous, Vast
+                    </div>
+                    <div class="vocab-item">
+                        <strong>Beautiful:</strong> Pretty, Lovely, Gorgeous
+                    </div>
+                    <div class="vocab-item">
+                        <strong>Tired:</strong> Exhausted, Weary, Fatigued
+                    </div>
+                </div>
+                <div class="vocab-card">
+                    <h3>Word of the Week</h3>
+                    <div class="vocab-feature">
+                        <h4>Serendipity</h4>
+                        <p><strong>Definition:</strong> Finding something good by chance</p>
+                        <p><strong>Example:</strong> "Meeting her was pure serendipity."</p>
+                        <p><strong>Pronunciation:</strong> ser-uh-nip-i-tee</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Quiz Section -->
+        <section id="quiz" class="section">
+            <h2>🎯 Test Your Knowledge</h2>
+            <div class="quiz-container">
+                <div class="quiz-box">
+                    <h3 id="quizQuestion">Click "Start Quiz" to begin</h3>
+                    <div class="quiz-options" id="quizOptions"></div>
+                    <div class="quiz-controls">
+                        <button class="quiz-btn" id="startQuizBtn" onclick="startQuiz()">Start Quiz</button>
+                        <button class="quiz-btn" id="nextQuizBtn" onclick="nextQuestion()" style="display:none;">Next Question</button>
+                    </div>
+                    <div class="quiz-score" id="quizScore"></div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Story Modal -->
+    <div id="storyModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeStory()">&times;</span>
+            <div id="storyContent"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 English Learning Hub. All rights reserved. | Designed by Neo Core Tech</p>
+            <p>Contact us: <a href="mailto:contact@neocoretech.com">contact@neocoretech.com</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
